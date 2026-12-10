@@ -12,6 +12,11 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  // Images are pre-sized and converted to WebP locally (scripts/optimize-images.mjs),
+  // so skip the Vercel Image Optimization service and its quota.
+  images: {
+    unoptimized: true,
+  },
 };
 
 export default nextConfig;

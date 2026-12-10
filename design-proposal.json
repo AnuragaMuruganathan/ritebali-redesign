@@ -1,0 +1,13 @@
+{
+  "site": "ritebali",
+  "industry": "gym-wellness-club",
+  "style": { "primary": "#11 Dark Luxury", "supporting": [], "layout": ["#65 Immersive Full-Screen UI", "#27 Bento Grid"], "interaction": ["#59 Kinetic Typography", "#71 Micro-interaction-Driven UI"] },
+  "fonts": ["Rector"],
+  "palette": ["#19191A", "#F3F3F1"],
+  "hero": "full-bleed RITE signage video under charcoal sticky bar, letter-rise Find Your Ritual bottom-left, Honeycombers award plate bottom-right",
+  "sections": ["video hero", "club space switcher: four big serif tabs left, 3-photo bento right crossfading per space", "membership price board: tall photo + 4x2 price tiles on stone", "member benefits: square artboard crossfade + accordion list", "class category switcher: categories / photo / class names", "coach expanding portrait panels with PT chips", "about bento: facade photo, pillars, Pererenan coast tile, partner logo marquee", "contact: photo, details, WhatsApp form + compact footer"],
+  "motifs": ["concrete-and-steel monochrome photography", "thin hairline grid from the gym architecture"],
+  "components": ["ClubSwitcher", "PriceBoard", "BenefitDeck", "ClassSwitcher", "CoachPanels", "PartnerMarquee"],
+  "header": "sticky charcoal bar, logo left, menu centre, book-a-class right",
+  "footer": "two-line charcoal footer, logo + menu + socials"
+}

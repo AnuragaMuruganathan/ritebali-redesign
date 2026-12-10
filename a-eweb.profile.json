@@ -1,0 +1,34 @@
+{
+  "site": "ritebali",
+  "originalUrl": "https://ritebali.com/",
+  "originalDomain": "ritebali.com",
+  "siteType": "single-page",
+  "industry": "gym-wellness-club",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Rector", "allowed": ["Rector"], "maxFamilies": 1 },
+  "colours": { "brand": ["#19191A", "#F3F3F1"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "#11 Dark Luxury",
+    "supporting": [],
+    "layout": ["#65 Immersive Full-Screen UI", "#27 Bento Grid"],
+    "interaction": ["#59 Kinetic Typography", "#71 Micro-interaction-Driven UI"]
+  },
+  "notes": [
+    "User: grid/inner gaps no more than 5px; no play/pause buttons; no numbers on sliders.",
+    "Rector (logo font) is a TRIAL file from the original site; it lacks : ; @ % en/em dashes, degree. Copy avoids them; @ in email falls back per glyph.",
+    "Header sticky (single page: menu must land on each full screen section)."
+  ]
+}

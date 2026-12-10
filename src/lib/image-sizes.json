@@ -1,0 +1,446 @@
+{
+ "about-duo": {
+  "w": 1200,
+  "h": 800,
+  "lg": 1200,
+  "sm": 640
+ },
+ "about-facade": {
+  "w": 1296,
+  "h": 729,
+  "lg": 1296,
+  "sm": 960
+ },
+ "about-gym": {
+  "w": 1290,
+  "h": 846,
+  "lg": 1200,
+  "sm": 640
+ },
+ "award": {
+  "w": 1600,
+  "h": 583,
+  "lg": 1200,
+  "sm": 640
+ },
+ "ben-duos": {
+  "w": 1080,
+  "h": 1080,
+  "lg": 1080,
+  "sm": 600
+ },
+ "ben-kitas": {
+  "w": 1081,
+  "h": 1080,
+  "lg": 1081,
+  "sm": 600
+ },
+ "ben-plusone": {
+  "w": 1080,
+  "h": 1080,
+  "lg": 1080,
+  "sm": 600
+ },
+ "ben-referral": {
+  "w": 1080,
+  "h": 1080,
+  "lg": 1080,
+  "sm": 600
+ },
+ "ben-routine": {
+  "w": 1080,
+  "h": 1080,
+  "lg": 1080,
+  "sm": 600
+ },
+ "cafe-coffee": {
+  "w": 1000,
+  "h": 1000,
+  "lg": 1000,
+  "sm": 640
+ },
+ "cafe-liquid": {
+  "w": 1000,
+  "h": 1778,
+  "lg": 1000,
+  "sm": 640
+ },
+ "cls-booty": {
+  "w": 1025,
+  "h": 1304,
+  "lg": 1025,
+  "sm": 640
+ },
+ "cls-boxing": {
+  "w": 1104,
+  "h": 1525,
+  "lg": 1104,
+  "sm": 640
+ },
+ "cls-hiit": {
+  "w": 1400,
+  "h": 2044,
+  "lg": 1200,
+  "sm": 640
+ },
+ "cls-main": {
+  "w": 1800,
+  "h": 1401,
+  "lg": 1800,
+  "sm": 960
+ },
+ "cls-martial": {
+  "w": 1400,
+  "h": 2100,
+  "lg": 1200,
+  "sm": 640
+ },
+ "cls-mobility": {
+  "w": 1400,
+  "h": 2493,
+  "lg": 1200,
+  "sm": 640
+ },
+ "cls-pilates": {
+  "w": 1400,
+  "h": 1750,
+  "lg": 1200,
+  "sm": 640
+ },
+ "cls-run": {
+  "w": 1800,
+  "h": 1013,
+  "lg": 1800,
+  "sm": 960
+ },
+ "cls-strength": {
+  "w": 1152,
+  "h": 2048,
+  "lg": 1152,
+  "sm": 640
+ },
+ "cls-x1": {
+  "w": 1400,
+  "h": 1750,
+  "lg": 1200,
+  "sm": 640
+ },
+ "cls-yoga": {
+  "w": 1153,
+  "h": 2048,
+  "lg": 1153,
+  "sm": 640
+ },
+ "cls-yogaroof": {
+  "w": 1400,
+  "h": 2096,
+  "lg": 1200,
+  "sm": 640
+ },
+ "club-cafe": {
+  "w": 1400,
+  "h": 2493,
+  "lg": 1200,
+  "sm": 640
+ },
+ "club-gym": {
+  "w": 1400,
+  "h": 1750,
+  "lg": 1200,
+  "sm": 640
+ },
+ "club-lab": {
+  "w": 1400,
+  "h": 2100,
+  "lg": 1200,
+  "sm": 640
+ },
+ "club-recovery": {
+  "w": 1400,
+  "h": 1750,
+  "lg": 1200,
+  "sm": 640
+ },
+ "coach-alan": {
+  "w": 900,
+  "h": 1124,
+  "lg": 720,
+  "sm": 400
+ },
+ "coach-ben": {
+  "w": 900,
+  "h": 1527,
+  "lg": 720,
+  "sm": 400
+ },
+ "coach-cakti": {
+  "w": 900,
+  "h": 1599,
+  "lg": 720,
+  "sm": 400
+ },
+ "coach-megan": {
+  "w": 900,
+  "h": 1499,
+  "lg": 720,
+  "sm": 400
+ },
+ "coach-paul": {
+  "w": 900,
+  "h": 1124,
+  "lg": 720,
+  "sm": 400
+ },
+ "coach-polina": {
+  "w": 900,
+  "h": 1124,
+  "lg": 720,
+  "sm": 400
+ },
+ "coach-simon": {
+  "w": 900,
+  "h": 1490,
+  "lg": 720,
+  "sm": 400
+ },
+ "coach-team": {
+  "w": 1400,
+  "h": 2100,
+  "lg": 1400,
+  "sm": 960
+ },
+ "coach-vena": {
+  "w": 900,
+  "h": 1599,
+  "lg": 720,
+  "sm": 400
+ },
+ "gym-skip": {
+  "w": 1440,
+  "h": 960,
+  "lg": 1440,
+  "sm": 960
+ },
+ "gym-tread": {
+  "w": 1400,
+  "h": 2100,
+  "lg": 1200,
+  "sm": 640
+ },
+ "hero-poster": {
+  "w": 1280,
+  "h": 720,
+  "lg": 1200,
+  "sm": 640
+ },
+ "home-05035": {
+  "w": 1800,
+  "h": 1011,
+  "lg": 1800,
+  "sm": 960
+ },
+ "lab-hero": {
+  "w": 1800,
+  "h": 1013,
+  "lg": 1800,
+  "sm": 960
+ },
+ "lab-scan": {
+  "w": 1000,
+  "h": 1500,
+  "lg": 1000,
+  "sm": 640
+ },
+ "pt-banner": {
+  "w": 1754,
+  "h": 987,
+  "lg": 1754,
+  "sm": 960
+ },
+ "rec-ice": {
+  "w": 1000,
+  "h": 1497,
+  "lg": 1000,
+  "sm": 640
+ },
+ "rec-sauna": {
+  "w": 642,
+  "h": 642,
+  "lg": 642,
+  "sm": 640
+ },
+ "slide1": {
+  "w": 1638,
+  "h": 2048,
+  "lg": 1638,
+  "sm": 960
+ },
+ "slide2": {
+  "w": 1638,
+  "h": 2048,
+  "lg": 1638,
+  "sm": 960
+ },
+ "slide3": {
+  "w": 1638,
+  "h": 2048,
+  "lg": 1638,
+  "sm": 960
+ },
+ "partners/0": {
+  "w": 400,
+  "h": 56
+ },
+ "partners/02-main-logo-white": {
+  "w": 148,
+  "h": 120
+ },
+ "partners/48cc-logo-white": {
+  "w": 331,
+  "h": 120
+ },
+ "partners/7am-7pm": {
+  "w": 384,
+  "h": 68
+ },
+ "partners/alchemy": {
+  "w": 198,
+  "h": 120
+ },
+ "partners/arte": {
+  "w": 388,
+  "h": 120
+ },
+ "partners/ashe": {
+  "w": 386,
+  "h": 101
+ },
+ "partners/bar-vera": {
+  "w": 385,
+  "h": 50
+ },
+ "partners/blacksand": {
+  "w": 379,
+  "h": 68
+ },
+ "partners/blu": {
+  "w": 197,
+  "h": 120
+ },
+ "partners/cafe-kitsune-white": {
+  "w": 359,
+  "h": 111
+ },
+ "partners/chop-house": {
+  "w": 382,
+  "h": 41
+ },
+ "partners/desa-kitsune-white": {
+  "w": 127,
+  "h": 120
+ },
+ "partners/further-hotel": {
+  "w": 316,
+  "h": 120
+ },
+ "partners/gather": {
+  "w": 297,
+  "h": 120
+ },
+ "partners/giselle": {
+  "w": 113,
+  "h": 120
+ },
+ "partners/house-of-sunday": {
+  "w": 226,
+  "h": 120
+ },
+ "partners/inare-white": {
+  "w": 400,
+  "h": 83
+ },
+ "partners/kenny-parker": {
+  "w": 400,
+  "h": 50
+ },
+ "partners/kitch-logo-white-55": {
+  "w": 394,
+  "h": 91
+ },
+ "partners/la-lab": {
+  "w": 373,
+  "h": 76
+ },
+ "partners/la-maison": {
+  "w": 400,
+  "h": 32
+ },
+ "partners/la-reserve": {
+  "w": 90,
+  "h": 120
+ },
+ "partners/logo-open-house": {
+  "w": 400,
+  "h": 111
+ },
+ "partners/masonry": {
+  "w": 396,
+  "h": 48
+ },
+ "partners/miss-yu": {
+  "w": 309,
+  "h": 120
+ },
+ "partners/mostly": {
+  "w": 382,
+  "h": 60
+ },
+ "partners/optimist": {
+  "w": 375,
+  "h": 90
+ },
+ "partners/origen": {
+  "w": 88,
+  "h": 120
+ },
+ "partners/primary-logo-white-1": {
+  "w": 170,
+  "h": 120
+ },
+ "partners/red-gunpowder": {
+  "w": 247,
+  "h": 120
+ },
+ "partners/riviera": {
+  "w": 252,
+  "h": 120
+ },
+ "partners/runamuk": {
+  "w": 393,
+  "h": 100
+ },
+ "partners/sanyook": {
+  "w": 222,
+  "h": 120
+ },
+ "partners/savaya-white": {
+  "w": 168,
+  "h": 120
+ },
+ "partners/shelter": {
+  "w": 395,
+  "h": 68
+ },
+ "partners/shosan": {
+  "w": 166,
+  "h": 120
+ },
+ "partners/woods": {
+  "w": 400,
+  "h": 107
+ },
+ "partners/zali": {
+  "w": 284,
+  "h": 120
+ }
+}
